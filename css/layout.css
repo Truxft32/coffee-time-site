@@ -1,0 +1,4 @@
+.header,.footer { background:#e0e0e0; padding:15px; }
+.nav { display:flex; gap:20px; justify-content:center; }
+.features { display:flex; gap:20px; flex-wrap:wrap; }
+.main { padding:20px; }
